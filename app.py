@@ -1,3 +1,4 @@
+import utils.transport
 import utils.session
 from flask import Flask, request, jsonify, render_template
 from chatbot import get_response
